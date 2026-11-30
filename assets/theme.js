@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Provenance theme — scripts
+   Alvero theme — scripts
    Vanilla JS, no dependencies. Custom elements + delegated events.
    ========================================================================== */
 (() => {

@@ -19,7 +19,8 @@
         "show_payment": true,
         "show_policies": true,
         "copyright": "All rights reserved.",
-        "show_wordmark": true
+        "show_wordmark": true,
+        "wordmark": "ALVERO"
       }
     },
     "popup": {

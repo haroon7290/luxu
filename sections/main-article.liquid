@@ -61,7 +61,7 @@
     "headline": {{ article.title | json }},
     "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }},
     "author": { "@type": "Person", "name": {{ article.author | json }} },
-    "publisher": { "@type": "Organization", "name": {{ shop.name | json }} }
+    "publisher": { "@type": "Organization", "name": {{ settings.brand_name | json }} }
     {%- if article.image -%},"image": {{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}{%- endif %}
   }
 </script>

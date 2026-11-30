@@ -8,7 +8,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>{{ 'gift_cards.issued.title' | t: value: gc_balance, shop: shop.name }}</title>
+    <title>{{ 'gift_cards.issued.title' | t: value: gc_balance, shop: settings.brand_name }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap">
     {{ 'theme.css' | asset_url | stylesheet_tag }}
@@ -26,7 +26,7 @@
   </head>
   <body>
     <main class="gift">
-      <p class="eyebrow">{{ shop.name }}</p>
+      <p class="eyebrow">{{ settings.brand_name }}</p>
       <h1 class="h2">{{ 'gift_cards.issued.subtext' | t }}</h1>
       <div class="gift__card">
         <span style="font-size: .75rem; letter-spacing: .2em; text-transform: uppercase;">{{ 'gift_cards.issued.label' | t }}</span>

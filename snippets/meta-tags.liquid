@@ -1,8 +1,8 @@
 {%- liquid
-  assign og_title = page_title | default: shop.name
+  assign og_title = page_title | default: settings.brand_name
   assign og_url = canonical_url | default: request.origin
   assign og_type = 'website'
-  assign og_description = page_description | default: shop.description | default: shop.name
+  assign og_description = page_description | default: shop.description | default: settings.brand_name
 
   if request.page_type == 'product'
     assign og_type = 'product'
@@ -12,7 +12,7 @@
     assign og_url = request.origin
   endif
 -%}
-<meta property="og:site_name" content="{{ shop.name }}">
+<meta property="og:site_name" content="{{ settings.brand_name }}">
 <meta property="og:url" content="{{ og_url }}">
 <meta property="og:title" content="{{ og_title | escape }}">
 <meta property="og:type" content="{{ og_type }}">
@@ -41,7 +41,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": {{ shop.name | json }},
+    "name": {{ settings.brand_name | json }},
     "url": {{ request.origin | append: routes.root_url | json }}
     {%- if settings.logo -%},
     "logo": {{ settings.logo | image_url: width: 500 | prepend: 'https:' | json }}
@@ -62,7 +62,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": {{ shop.name | json }},
+    "name": {{ settings.brand_name | json }},
     "potentialAction": {
       "@type": "SearchAction",
       "target": {{ search_target | json }},

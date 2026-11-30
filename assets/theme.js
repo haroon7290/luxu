@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Alvero theme — scripts
+   Alvéroo theme — scripts
    Vanilla JS, no dependencies. Custom elements + delegated events.
    ========================================================================== */
 (() => {

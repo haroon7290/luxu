@@ -7,13 +7,13 @@
 
 {%- capture logo_markup -%}
   <div class="header__logo">
-    {%- if request.page_type == 'index' -%}<h1 class="visually-hidden">{{ shop.name }}</h1>{%- endif -%}
-    <a href="{{ routes.root_url }}" aria-label="{{ shop.name }}">
+    {%- if request.page_type == 'index' -%}<h1 class="visually-hidden">{{ settings.brand_name }}</h1>{%- endif -%}
+    <a href="{{ routes.root_url }}" aria-label="{{ settings.brand_name }}">
       {%- if settings.logo != blank -%}
-        {%- assign logo_alt = settings.logo.alt | default: shop.name -%}
+        {%- assign logo_alt = settings.logo.alt | default: settings.brand_name -%}
         {{ settings.logo | image_url: width: 600 | image_tag: widths: '150,300,450,600', sizes: '(min-width: 990px) 300px, 200px', alt: logo_alt, loading: 'eager' }}
       {%- else -%}
-        <span class="header__logo-text">{{ shop.name }}</span>
+        <span class="header__logo-text">{{ settings.brand_name }}</span>
       {%- endif -%}
       {%- if settings.logo_tagline != blank and section.settings.show_tagline -%}
         <span class="header__tagline">{{ settings.logo_tagline }}</span>
@@ -216,7 +216,7 @@
   <div class="drawer__overlay" data-close></div>
   <div class="drawer__panel color-{{ section.settings.menu_color_scheme }}" role="dialog" aria-modal="true" aria-label="{{ 'header.menu' | t }}" tabindex="-1">
     <div class="drawer__header">
-      <span class="h4">{{ shop.name }}</span>
+      <span class="h4">{{ settings.brand_name }}</span>
       <button type="button" class="icon-btn" data-close aria-label="{{ 'accessibility.close' | t }}">{% render 'icon', icon: 'close' %}</button>
     </div>
     <div class="drawer__body">

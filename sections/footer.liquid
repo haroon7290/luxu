@@ -19,9 +19,9 @@
               <a href="{{ routes.root_url }}" class="footer__logo">
                 {%- assign flogo = block.settings.logo | default: settings.logo_inverse | default: settings.logo -%}
                 {%- if flogo != blank -%}
-                  {{ flogo | image_url: width: 500 | image_tag: loading: 'lazy', alt: shop.name, style: 'width: 160px' }}
+                  {{ flogo | image_url: width: 500 | image_tag: loading: 'lazy', alt: settings.brand_name, style: 'width: 160px' }}
                 {%- else -%}
-                  <span class="footer__logo-text">{{ shop.name }}</span>
+                  <span class="footer__logo-text">{{ settings.brand_name }}</span>
                 {%- endif -%}
               </a>
               {%- if block.settings.text != blank -%}<div class="footer__text rte">{{ block.settings.text }}</div>{%- endif -%}
@@ -90,7 +90,7 @@
     {%- endif -%}
 
     <div class="footer__bottom">
-      <p>&copy; {{ 'now' | date: '%Y' }} {{ shop.name | link_to: routes.root_url }}. {{ section.settings.copyright }}</p>
+      <p>&copy; {{ 'now' | date: '%Y' }} {{ settings.brand_name | link_to: routes.root_url }}. {{ section.settings.copyright }}</p>
       {%- if section.settings.show_policies -%}
         <ul class="footer__policies" role="list">
           {%- for policy in shop.policies -%}
@@ -105,7 +105,7 @@
     </div>
 
     {%- if section.settings.show_wordmark -%}
-      <p class="footer__wordmark" aria-hidden="true">{{ section.settings.wordmark | default: shop.name }}</p>
+      <p class="footer__wordmark" aria-hidden="true">{{ section.settings.wordmark | default: settings.brand_name }}</p>
     {%- endif -%}
   </div>
 </footer>

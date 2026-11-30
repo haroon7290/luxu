@@ -5,13 +5,51 @@
     "footer": {
       "type": "footer",
       "blocks": {
-        "brand": { "type": "brand", "settings": { "show_social": true } },
-        "links-1": { "type": "links", "settings": { "heading": "Shopping", "menu": "footer" } },
-        "text-1": { "type": "text", "settings": { "heading": "Authenticity & condition", "link_label": "Our standard", "link": "" } },
-        "contact-1": { "type": "contact", "settings": { "heading": "Client care", "email_label": "Orders & questions", "email": "care@example.com", "email_2_label": "Returns", "hours": "Mon–Fri, 9:00–18:00 CET" } },
-        "newsletter-1": { "type": "newsletter", "settings": { "heading": "First look" } }
+        "brand": {
+          "type": "brand",
+          "settings": {
+            "show_social": true
+          }
+        },
+        "links-1": {
+          "type": "links",
+          "settings": {
+            "heading": "Shopping",
+            "menu": "footer"
+          }
+        },
+        "text-1": {
+          "type": "text",
+          "settings": {
+            "heading": "Authenticity & condition",
+            "link_label": "Our standard",
+            "link": ""
+          }
+        },
+        "contact-1": {
+          "type": "contact",
+          "settings": {
+            "heading": "Client care",
+            "email_label": "Orders & questions",
+            "email": "care@example.com",
+            "email_2_label": "Returns",
+            "hours": "Mon–Fri, 9:00–18:00 CET"
+          }
+        },
+        "newsletter-1": {
+          "type": "newsletter",
+          "settings": {
+            "heading": "First look"
+          }
+        }
       },
-      "block_order": ["brand", "links-1", "text-1", "contact-1", "newsletter-1"],
+      "block_order": [
+        "brand",
+        "links-1",
+        "text-1",
+        "contact-1",
+        "newsletter-1"
+      ],
       "settings": {
         "color_scheme": "scheme-3",
         "show_country": true,
@@ -20,7 +58,7 @@
         "show_policies": true,
         "copyright": "All rights reserved.",
         "show_wordmark": true,
-        "wordmark": "ALVERO"
+        "wordmark": "ALVÉROO"
       }
     },
     "popup": {
@@ -29,5 +67,8 @@
       "settings": {}
     }
   },
-  "order": ["footer", "popup"]
+  "order": [
+    "footer",
+    "popup"
+  ]
 }

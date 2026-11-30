@@ -52,7 +52,7 @@
         "type": "text",
         "id": "logo_tagline",
         "label": "Tagline under logo",
-        "default": "Certified pre-owned luxury"
+        "default": "Pre-owned designer bags, restored"
       },
       {
         "type": "image_picker",
@@ -593,25 +593,25 @@
         "type": "text",
         "id": "trust_2",
         "label": "Message 2",
-        "default": "14-day returns"
+        "default": "Professionally cleaned & conditioned"
       },
       {
         "type": "text",
         "id": "trust_3",
         "label": "Message 3",
-        "default": "Insured, tracked shipping"
+        "default": "14-day returns"
       },
       {
         "type": "text",
         "id": "trust_4",
         "label": "Message 4",
-        "default": "Secure checkout"
+        "default": "Insured, tracked shipping"
       },
       {
         "type": "text",
         "id": "trust_5",
         "label": "Message 5",
-        "default": "Complimentary gift wrapping"
+        "default": "Secure checkout"
       }
     ]
   },
@@ -640,14 +640,14 @@
         "type": "text",
         "id": "search_shortcuts",
         "label": "Designer shortcuts",
-        "default": "Chanel, Louis Vuitton, Hermès, Gucci, Prada, Dior",
+        "default": "Louis Vuitton, Chanel, Hermès, Gucci, Dior, Prada",
         "info": "Comma separated. Shown in the search panel."
       },
       {
         "type": "text",
         "id": "search_popular",
         "label": "Popular searches",
-        "default": "Shoulder bag, Card holder, Tote, Necklace, Silk scarf",
+        "default": "Shoulder bag, Tote, Crossbody, Top handle, Mini bag",
         "info": "Comma separated."
       },
       {

@@ -43,15 +43,15 @@
       "discount_placeholder": "Enter code",
       "duties_and_taxes_included": "Duties and taxes included. Shipping calculated at checkout.",
       "empty": "Your bag is empty",
-      "empty_text": "Every piece is one of a kind — when you find the one, it will be waiting here.",
+      "empty_text": "Every bag is one of a kind — when you find the one, it will be waiting here.",
       "error": "Something went wrong. Please try again.",
       "free_shipping_away": "You're {{ amount }} away from complimentary shipping",
       "free_shipping_reached": "You've unlocked complimentary shipping",
       "have_account": "Have an account?",
       "increase": "Increase quantity",
       "items_count": {
-        "one": "{{ count }} piece",
-        "other": "{{ count }} pieces"
+        "one": "{{ count }} bag",
+        "other": "{{ count }} bags"
       },
       "note": "Add a note",
       "note_placeholder": "Special instructions or a gift message",
@@ -81,12 +81,12 @@
       "all": "Collections",
       "grid": "Grid columns",
       "items": {
-        "one": "{{ count }} piece",
-        "other": "{{ count }} pieces"
+        "one": "{{ count }} bag",
+        "other": "{{ count }} bags"
       },
       "load_more": "Load more",
-      "no_matches": "No pieces match these filters",
-      "no_matches_text": "Try removing a filter or two — new arrivals land every week.",
+      "no_matches": "No bags match these filters",
+      "no_matches_text": "Try removing a filter or two — freshly restored bags land every week.",
       "showing": "Showing {{ shown }} of {{ total }}"
     },
     "sorting": {
@@ -219,11 +219,11 @@
       "collections": "Collections",
       "designers": "Designers",
       "no_results": "No results for “{{ terms }}”",
-      "no_results_text": "Check the spelling or try a designer name, category or colour.",
+      "no_results_text": "Check the spelling or try a designer, bag style or colour.",
       "pages": "Pages & stories",
-      "placeholder": "Search designers, styles, items…",
+      "placeholder": "Search designers, bag styles…",
       "popular": "Popular searches",
-      "products": "Pieces",
+      "products": "Bags",
       "results_for": "Results for “{{ terms }}”",
       "start": "What are you looking for?",
       "submit": "Search",
@@ -279,7 +279,7 @@
       "add_to_cart": "Add to bag",
       "added": "Added to your bag",
       "adding": "Adding…",
-      "auth_text": "Checked by two specialists before listing.",
+      "auth_text": "Authenticated, then deep cleaned and conditioned before listing.",
       "auth_title": "Authenticity guaranteed",
       "choose_options": "Choose options",
       "condition_label": "Condition",
@@ -292,9 +292,9 @@
       "new_in": "New in",
       "on_sale": "Sale",
       "one_of_one": "One of one",
-      "only_one": "One of one — only this piece available",
+      "only_one": "One of one — only this bag available",
       "placeholder_condition": "Excellent",
-      "placeholder_title": "Your product title",
+      "placeholder_title": "Your bag title",
       "placeholder_vendor": "Designer",
       "price_from": "From",
       "quick_view": "Quick view",
@@ -335,7 +335,7 @@
     "404": {
       "link": "Browse new arrivals",
       "subtext": "The page you're looking for has moved, sold or never existed. Let's find you something beautiful instead.",
-      "title": "This piece has found a new home"
+      "title": "This bag has found a new home"
     }
   },
   "wishlist": {
@@ -343,7 +343,7 @@
     "clear": "Clear all",
     "count": "Saved",
     "empty": "Nothing saved yet",
-    "empty_text": "Tap the heart on any piece to keep it here.",
+    "empty_text": "Tap the heart on any bag to keep it here.",
     "removed": "Removed from your list",
     "save": "Save",
     "save_item": "Save {{ title }}",

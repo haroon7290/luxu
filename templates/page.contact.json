@@ -15,7 +15,7 @@
       "blocks": {
         "q1": { "type": "question", "settings": { "question": "How long does delivery take?", "answer": "<p>Most orders are dispatched within two business days and arrive within 3–6 business days, fully insured.</p>" } },
         "q2": { "type": "question", "settings": { "question": "How do I start a return?", "answer": "<p>Email us within 14 days of delivery with your order number and we'll send a prepaid label.</p>" } },
-        "q3": { "type": "question", "settings": { "question": "Do you buy pre-owned pieces?", "answer": "<p>Yes — send us photos and details of your item through the form above, choosing “Selling to us”.</p>" } }
+        "q3": { "type": "question", "settings": { "question": "Do you buy pre-owned bags?", "answer": "<p>Yes — send us photos and details of your bag through the form above, choosing “Selling to us”.</p>" } }
       },
       "block_order": ["q1", "q2", "q3"],
       "settings": { "color_scheme": "scheme-2", "layout": "split", "heading": "Before you <em>write</em>" }

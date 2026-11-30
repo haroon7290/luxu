@@ -8,7 +8,8 @@
         "brand": {
           "type": "brand",
           "settings": {
-            "show_social": true
+            "show_social": true,
+            "text": "<p>Authentic pre-owned designer bags — each one authenticated, deep cleaned and conditioned in our studio before it reaches you.</p>"
           }
         },
         "links-1": {
@@ -21,9 +22,10 @@
         "text-1": {
           "type": "text",
           "settings": {
-            "heading": "Authenticity & condition",
-            "link_label": "Our standard",
-            "link": ""
+            "heading": "Authenticity & restoration",
+            "link_label": "Our restoration process",
+            "link": "",
+            "text": "<p>Every bag is checked by our specialists, then cleaned, conditioned and graded honestly. Any remaining wear is shown in the photos.</p>"
           }
         },
         "contact-1": {

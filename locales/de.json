@@ -43,15 +43,15 @@
       "discount_placeholder": "Code eingeben",
       "duties_and_taxes_included": "Inklusive Zölle und Steuern. Versand wird an der Kasse berechnet.",
       "empty": "Ihr Warenkorb ist leer",
-      "empty_text": "Jedes Stück ist ein Unikat — wenn Sie Ihres finden, wartet es hier auf Sie.",
+      "empty_text": "Jede Tasche ist ein Unikat — wenn Sie Ihre finden, wartet sie hier auf Sie.",
       "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
       "free_shipping_away": "Noch {{ amount }} bis zum kostenlosen Versand",
       "free_shipping_reached": "Sie erhalten kostenlosen Versand",
       "have_account": "Sie haben ein Konto?",
       "increase": "Menge erhöhen",
       "items_count": {
-        "one": "{{ count }} Stück",
-        "other": "{{ count }} Stücke"
+        "one": "{{ count }} Tasche",
+        "other": "{{ count }} Taschen"
       },
       "note": "Notiz hinzufügen",
       "note_placeholder": "Besondere Hinweise oder Geschenknachricht",
@@ -81,12 +81,12 @@
       "all": "Kollektionen",
       "grid": "Rasterspalten",
       "items": {
-        "one": "{{ count }} Stück",
-        "other": "{{ count }} Stücke"
+        "one": "{{ count }} Tasche",
+        "other": "{{ count }} Taschen"
       },
       "load_more": "Mehr laden",
-      "no_matches": "Keine Stücke entsprechen diesen Filtern",
-      "no_matches_text": "Entfernen Sie einen Filter — jede Woche kommen neue Stücke hinzu.",
+      "no_matches": "Keine Taschen entsprechen diesen Filtern",
+      "no_matches_text": "Entfernen Sie einen Filter — jede Woche kommen frisch restaurierte Taschen hinzu.",
       "showing": "{{ shown }} von {{ total }}"
     },
     "sorting": {
@@ -221,9 +221,9 @@
       "no_results": "Keine Ergebnisse für „{{ terms }}“",
       "no_results_text": "Prüfen Sie die Schreibweise oder versuchen Sie einen Designer, eine Kategorie oder Farbe.",
       "pages": "Seiten & Beiträge",
-      "placeholder": "Designer, Stile, Stücke suchen…",
+      "placeholder": "Designer, Taschenstile suchen…",
       "popular": "Beliebte Suchen",
-      "products": "Stücke",
+      "products": "Taschen",
       "results_for": "Ergebnisse für „{{ terms }}“",
       "start": "Wonach suchen Sie?",
       "submit": "Suchen",
@@ -279,7 +279,7 @@
       "add_to_cart": "In den Warenkorb",
       "added": "Zum Warenkorb hinzugefügt",
       "adding": "Wird hinzugefügt…",
-      "auth_text": "Vor dem Verkauf von zwei Experten geprüft.",
+      "auth_text": "Vor dem Verkauf authentifiziert, gründlich gereinigt und gepflegt.",
       "auth_title": "Echtheit garantiert",
       "choose_options": "Optionen wählen",
       "condition_label": "Zustand",
@@ -292,9 +292,9 @@
       "new_in": "Neu",
       "on_sale": "Sale",
       "one_of_one": "Unikat",
-      "only_one": "Unikat — nur dieses Stück verfügbar",
+      "only_one": "Unikat — nur diese Tasche verfügbar",
       "placeholder_condition": "Ausgezeichnet",
-      "placeholder_title": "Ihr Produkttitel",
+      "placeholder_title": "Ihr Taschentitel",
       "placeholder_vendor": "Designer",
       "price_from": "Ab",
       "quick_view": "Schnellansicht",
@@ -335,7 +335,7 @@
     "404": {
       "link": "Neuheiten entdecken",
       "subtext": "Die gesuchte Seite wurde verschoben, verkauft oder hat nie existiert. Finden wir etwas Schönes für Sie.",
-      "title": "Dieses Stück hat ein neues Zuhause gefunden"
+      "title": "Diese Tasche hat ein neues Zuhause gefunden"
     }
   },
   "wishlist": {
@@ -343,7 +343,7 @@
     "clear": "Alle löschen",
     "count": "Gemerkt",
     "empty": "Noch nichts gemerkt",
-    "empty_text": "Tippen Sie auf das Herz eines Stücks, um es hier zu speichern.",
+    "empty_text": "Tippen Sie auf das Herz einer Tasche, um sie hier zu speichern.",
     "removed": "Von der Merkliste entfernt",
     "save": "Merken",
     "save_item": "{{ title }} merken",

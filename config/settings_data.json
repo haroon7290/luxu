@@ -1,6 +1,6 @@
 {
   "current": {
-    "logo_tagline": "Certified pre-owned luxury",
+    "logo_tagline": "Pre-owned designer bags, restored",
     "font_source": "google",
     "google_heading_font": "Cormorant Garamond",
     "google_body_font": "Jost",
@@ -82,7 +82,7 @@
   },
   "presets": {
     "Default": {
-      "logo_tagline": "Certified pre-owned luxury",
+      "logo_tagline": "Pre-owned designer bags, restored",
       "font_source": "google",
       "google_heading_font": "Cormorant Garamond",
       "google_body_font": "Jost",
